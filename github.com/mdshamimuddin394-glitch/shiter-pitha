@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>শীতের পিঠা - সিলেটের ঐতিহ্য</title>
+<style>
+body{font-family:Hind Siliguri,sans-serif;background:#fff8ee;margin:0;text-align:center}
+header{background:#b71c1c;color:white;padding:25px}
+header h1{margin:0;font-size:32px}
+header p{margin:5px}
+.pitha-box{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;padding:20px}
+.card{background:white;width:260px;border-radius:15px;box-shadow:0 4px 10px rgba(0,0,0,0.15);overflow:hidden;padding-bottom:15px}
+.card img{width:100%;height:160px;object-fit:cover}
+.card h2{margin:10px 0 5px;color:#b71c1c}
+.card p{padding:0 10px;color:#555}
+.price{font-size:20px;font-weight:bold;color:green}
+button{background:#ff6f00;color:white;border:none;padding:10px 20px;border-radius:20px;font-size:16px;cursor:pointer}
+button:hover{background:#e65100}
+footer{background:#333;color:white;padding:15px;margin-top:20px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>❄️ শীতের পিঠা উৎসব ❄️</h1>
+<p>সিলেটের সেরা ভাপা, চিতই আর পাটিসাপটা | SHTV24</p>
+</header>
+
+<div class="pitha-box">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500" alt="ভাপা পিঠা">
+<h2>ভাপা পিঠা</h2>
+<p>গরম গরম নারকেল আর গুড় দিয়া বানানো সিলেটের সেরা ভাপা পিঠা।</p>
+<div class="price">মাত্র ৩০ টাকা</div><br>
+<button onclick="order('ভাপা পিঠা')">অর্ডার করো</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1626074353765-517a681e40be?w=500" alt="চিতই পিঠা">
+<h2>চিতই পিঠা</h2>
+<p>সরিষার ভর্তা আর শুটকি ভর্তা দিয়া মজাদার চিতই পিঠা।</p>
+<div class="price">মাত্র ২০ টাকা</div><br>
+<button onclick="order('চিতই পিঠা')">অর্ডার করো</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500" alt="পাটিসাপটা">
+<h2>পাটিসাপটা পিঠা</h2>
+<p>দুধের ক্ষীর আর নারকেল দিয়া ভরা মিষ্টি পাটিসাপটা।</p>
+<div class="price">মাত্র ৪০ টাকা</div><br>
+<button onclick="order('পাটিসাপটা')">অর্ডার করো</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1567337710282-00832b415979?w=500" alt="দুধ চিতই">
+<h2>দুধ চিতই</h2>
+<p>ঘন দুধে ভিজানো নরম তুলতুলে দুধ চিতই পিঠা।</p>
+<div class="price">মাত্র ৫০ টাকা</div><br>
+<button onclick="order('দুধ চিতই')">অর্ডার করো</button>
+</div>
+
+</div>
+
+<footer>
+<p>📍 সিলেট, বাংলাদেশ | 📞 অর্ডার করতে কল করো: 017XX-XXXXXX</p>
+<p>Made by SHTV24 - শামীম উদ্দিন</p>
+</footer>
+
+<script>
+function order(name){
+alert(name + " অর্ডার হইছে ভাই! ধন্যবাদ ❤️");
+}
+</script>
+
+</body>
+</html>
